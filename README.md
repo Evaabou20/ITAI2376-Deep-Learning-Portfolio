@@ -55,13 +55,20 @@ The portfolio follows the course module structure, progressing from fundamental 
 
 ## Final Project — CyberShield AI
 
-### Intelligent Cybersecurity Threat Analysis Agent
+### 🛡️ Intelligent Cybersecurity Threat Analysis Agent
 
 CyberShield AI is a process automation agent designed to analyze suspicious emails, URLs, and security logs.
 
 The project integrates generative AI, external threat intelligence, reinforcement learning, agent memory, automated planning, and an interactive Gradio interface.
 
-**Key Features:**
+**Project Information:**
+
+- Project Type: Process Automation Agent
+- Developer: Eva Abou Harb
+- Team: Individual
+- Version: 1.0.0
+
+### Key Features
 
 - AI-powered cybersecurity threat analysis.
 - VirusTotal and Google Safe Browsing integration.
@@ -71,9 +78,20 @@ The project integrates generative AI, external threat intelligence, reinforcemen
 - Input validation and fallback mechanisms.
 - Interactive Gradio interface.
 
-[View CyberShield AI Repository](https://github.com/Evaabou20/CyberShield-AI)
+### Project Deliverables
 
-[View Official Project Release](https://github.com/Evaabou20/CyberShield-AI/releases/tag/v1.0.0)
+The following resources provide a complete overview and demonstration of CyberShield AI.
+
+| Resource | Description | Access |
+|---|---|---|
+| Source Code | Complete CyberShield AI repository and documentation | [View Repository](https://github.com/Evaabou20/CyberShield-AI) |
+| Technical Report | System architecture, implementation, evaluation, and safety considerations | [View PDF](https://github.com/Evaabou20/CyberShield-AI/blob/main/FN_Report_EvaAbouHarb_Individual_ITAI2376.pdf) |
+| Demonstration Video | Interactive demonstration of the agent's capabilities and security assessments | [Download MP4](https://github.com/Evaabou20/CyberShield-AI/releases/download/v1.0.0/FN_Demo_EvaAbouHarb_Individual_ITAI2376.mp4) |
+| Official Release | CyberShield AI v1.0.0 and release documentation | [View Release](https://github.com/Evaabou20/CyberShield-AI/releases/tag/v1.0.0) |
+
+The demonstration was recorded using a local Windows deployment of the Gradio interface due to temporary availability issues with the Colab sharing service.
+
+CyberShield AI is an educational cybersecurity decision-support prototype. All assessments require human verification before operational use.
 
 ## Portfolio Presentation
 

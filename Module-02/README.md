@@ -46,9 +46,11 @@ Both frameworks produced the same top prediction but different confidence scores
 
 ## Assignment Deliverables
 
-- Comparative analysis presentation (PowerPoint).
-- Written comparative analysis (Word document).
-- Practical VGG16 demonstration (Jupyter Notebook).
+| Deliverable | File |
+|---|---|
+| Comparative Analysis Presentation | [View PowerPoint](A02a_Individual_EvaAbouHarb_ITAI2376.pptx) |
+| Written Comparative Analysis | [View Report](A02b_Individual_EvaAbouHarb_ITA2376.docx) |
+| Practical VGG16 Demonstration | [View Jupyter Notebook](TensorFlow_vs_PyTorch_VGG16_Demo.ipynb) |
 
 ## Learning Reflection
 

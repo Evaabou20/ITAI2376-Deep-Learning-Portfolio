@@ -53,7 +53,9 @@ The presentation illustrates a typical CNN workflow:
 
 ## Assignment Deliverable
 
-[View Neural Network Zoo Presentation (PDF)](A03_Individual_EvaAbouHarb_ITAI2376.pdf)
+| Deliverable | File |
+|---|---|
+| Neural Network Zoo Presentation | [View PDF](./A03_Individual_EvaAbouHarb_ITAI2376.pdf) |
 
 ## Learning Reflection
 

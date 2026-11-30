@@ -18,23 +18,23 @@ The portfolio follows the course module structure, progressing from fundamental 
 
 ## Course Modules
 
-| Module | Topic |
-|---|---|
-| 00 | Start Here and Course Resources |
-| 01 | Welcome and Course Introduction |
-| 02 | Deep Learning Environments, Libraries, and Tools |
-| 03 | Neural Network Basics |
-| 04 | Convolutional Neural Networks |
-| 05 | Sequence Modeling and NLP |
-| 06 | Transformers and Attention Mechanisms |
-| 07 | Variational Autoencoders (VAEs) |
-| 08 | Generative Adversarial Networks (GANs) |
-| 09 | Generative AI with Diffusion Models |
-| 10 | Reinforcement Learning and AI Agents |
-| 11 | Reasoning Models, RAG, and Reasoning Agents |
-| 12 | Agent Planning and Orchestration |
-| 13 | AI Agents |
-| 14 | Multi-Agent Systems and Applications |
+| Module | Topic | Access |
+|---|---|---|
+| 00 | Start Here – Course Orientation | [View Module](Module-00/README.md) |
+| 01 | Welcome and Course Introduction | [View Module](Module-01/README.md) |
+| 02 | Deep Learning Environments, Libraries and Tools | [View Module](Module-02/README.md) |
+| 03 | Neural Networks Basics | [View Module](Module-03/README.md) |
+| 04 | Convolutional Neural Networks | [View Module](Module-04/README.md) |
+| 05 | Sequence Modeling and NLP | [View Module](Module-05/README.md) |
+| 06 | Transformers and Attention Mechanisms | [View Module](Module-06/README.md) |
+| 07 | Variational Autoencoders (VAEs) | [View Module](Module-07/README.md) |
+| 08 | Generative Adversarial Networks (GANs) | [View Module](Module-08/README.md) |
+| 09 | Generative AI with Diffusion Models | [View Module](Module-09/README.md) |
+| 10 | Reinforcement Learning and AI Agents | [View Module](Module-10/README.md) |
+| 11 | Reasoning Models, RAG and Reasoning Agents | [View Module](Module-11/README.md) |
+| 12 | Agent Planning and Orchestration | [View Module](Module-12/README.md) |
+| 13 | AI Agents | [View Module](Module-13/README.md) |
+| 14 | Multi-Agent Systems and Applications | [View Module](Module-14/README.md) |
 
 ## Learning Objectives
 
@@ -48,10 +48,60 @@ The portfolio follows the course module structure, progressing from fundamental 
 
 ## Featured Assignments
 
-- A02 – Comparative Analysis of Machine Learning and Deep Learning Tools and Frameworks
-- A03 – Neural Network Zoo
-- A04 – Deep Learning for an 11-Year-Old
-- A05 – Analyzing "Arrival" Through the Lens of NLP
+The following assignments demonstrate my understanding of deep learning frameworks, neural network architectures, optimization techniques, and natural language processing.
+
+| Assignment | Title | Grade | Access |
+|---|---|---|---|
+| A02 | A Comparative Analysis of Machine Learning and Deep Learning Tools and Frameworks | 98/100 | [View Assignment](Module-02/README.md) |
+| A03 | Neural Network Zoo | 94/100 | [View Assignment](Module-03/README.md) |
+| A04 | Deep Learning for an 11-Year-Old | 95/100 | [View Assignment](Module-04/README.md) |
+| A05 | Analyzing Arrival Through the Lens of NLP | 95/100 | [View Assignment](Module-05/README.md) |
+
+Each assignment includes its respective deliverables, technical concepts, supporting resources, and learning reflections.
+
+## Midterm Project – Creating Images with Diffusion Models
+
+**Project Type:** Individual Midterm Project  
+**Grade:** 95/100  
+**Submission Date:** October 31, 2026
+
+This project explores generative artificial intelligence through the training and evaluation of a class-conditioned U-Net diffusion model using the Fashion-MNIST dataset.
+
+### Key Technical Highlights
+
+- Class-conditioned image generation.
+- Forward and reverse diffusion processes.
+- U-Net architecture with timestep and class embeddings.
+- GPU-accelerated training using Google Colab.
+- Training and validation loss analysis.
+- CLIP-based image-text similarity evaluation.
+- Experimental analysis and model limitations.
+
+### Experimental Results
+
+| Metric | Result |
+|---|---|
+| Training Epochs | 30 |
+| Diffusion Timesteps | 300 |
+| Training Images | 48,000 |
+| Validation Images | 12,000 |
+| Final Training Loss | 0.0713 |
+| Final Validation Loss | 0.0724 |
+| Best Validation Loss | 0.0709 |
+| Mean CLIP Similarity | 0.2842 |
+
+### Project Deliverables
+
+| Deliverable | Access |
+|---|---|
+| Complete Project Documentation | [View Midterm Project](Midterm-Project/README.md) |
+| Executed Jupyter Notebook | [View Notebook](Midterm-Project/MD_Notebook_Eva_AbouHarb_ITAI.ipynb) |
+| Technical Report | [View PDF Report](Midterm-Project/MD_Report_Eva_AbouHarb_ITAI.pdf) |
+| Related Course Module | [View Module 09](Module-09/README.md) |
+
+The experiment demonstrated the model's ability to generate recognizable clothing-like structures while identifying limitations in image clarity and class conditioning.
+
+The original notebook source is acknowledged in the complete project documentation and technical report.
 
 ## Final Project — CyberShield AI
 
@@ -95,7 +145,20 @@ CyberShield AI is an educational cybersecurity decision-support prototype. All a
 
 ## Portfolio Presentation
 
-The final portfolio presentation will summarize significant coursework, technical projects, learning outcomes, and personal reflections.
+The final portfolio presentation provides a comprehensive overview of my academic journey throughout ITAI 2376 – Deep Learning in Artificial Intelligence.
+
+The presentation highlights:
+
+- Key deep learning concepts and course modules.
+- Completed assignments and academic achievements.
+- Midterm diffusion model experiment.
+- CyberShield AI final project.
+- Technical skills and practical experience.
+- Learning reflections and professional development.
+
+**Presentation Status:** In development.
+
+The final PowerPoint presentation and PDF version will be added upon completion.
 
 ## Academic Integrity and Attribution
 

@@ -177,10 +177,11 @@ These improvements are proposed future experiments and were not implemented in t
 
 ## Project Deliverables
 
-| Deliverable | Description |
-|---|---|
-| Executed Jupyter Notebook | Model training, generated images, evaluation outputs, and analysis responses |
-| Technical Report | Experimental configuration, results, visualizations, limitations, and analysis |
+| Deliverable | Description | Access |
+|---|---|---|
+| Executed Jupyter Notebook | Model training, generated images, evaluation outputs, and analysis responses | [View Notebook](MD_Notebook_Eva_AbouHarb_ITAI.ipynb) |
+| Technical Report (PDF) | Experimental configuration, results, visualizations, limitations, and analysis | [View Report](MD_Report_Eva_AbouHarb_ITAI.pdf) |
+| Original Source Notebook | Reconstructed Fashion-MNIST diffusion notebook by Brandie Griffin | [View Original Source](https://github.com/brandiegriffin83/brandiegriffin83/blob/main/L09_Diffusion_student_notebook_ITAI_2376.ipynb) |
 
 ## My Contributions
 

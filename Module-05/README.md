@@ -76,8 +76,8 @@ This conceptual solution combines rule-based analysis, statistical learning, dee
 
 | Deliverable | File |
 |---|---|
-| Arrival NLP Analysis Presentation | [View PowerPoint](./A05_Individual_EvaAbouHarb_ITAI2376.pptx) |
-| Written Analytical Report | [View Report](./A05_Individual_EvaAbouHarb_ITAI2376.docx) |
+| Arrival NLP Analysis Presentation | [View PowerPoint](https://github.com/Evaabou20/ITAI2376-Deep-Learning-Portfolio/blob/main/Module-05/A05_Individual_EvaAbouHarb_ITAI2376.pptx) |
+| Written Analytical Report | [View Report](https://github.com/Evaabou20/ITAI2376-Deep-Learning-Portfolio/blob/main/Module-05/A05_Individual_EvaAbouHarb_ITAI2376.docx) |
 
 ## Learning Reflection
 

@@ -208,7 +208,9 @@ This experience contributed to my understanding of deep learning architectures, 
 
 ## Related Course Module
 
-[Module 09 – Generative AI with Diffusion Models](../Module-09/README.md)
+**Module 09 – Generative AI with Diffusion Models**
+
+[View Module](../Module-09/README.md)
 
 ## Source Acknowledgment and Academic Integrity
 
@@ -216,7 +218,9 @@ The official starter notebook was unavailable to me before the submission deadli
 
 **Original Source:** Brandie Griffin
 
-[Original Fashion-MNIST Diffusion Notebook](https://github.com/brandiegriffin83/brandiegriffin83/blob/main/L09_Diffusion_student_notebook_ITAI_2376.ipynb)
+**Source Notebook:** Fashion-MNIST Diffusion Student Notebook
+
+[View Original Notebook on GitHub](https://github.com/brandiegriffin83/brandiegriffin83/blob/main/L09_Diffusion_student_notebook_ITAI_2376.ipynb)
 
 **Source Access Date:** October 31, 2026
 

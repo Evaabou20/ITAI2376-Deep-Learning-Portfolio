@@ -143,22 +143,19 @@ The demonstration was recorded using a local Windows deployment of the Gradio in
 
 CyberShield AI is an educational cybersecurity decision-support prototype. All assessments require human verification before operational use.
 
-## Portfolio Presentation
+## 📊 Portfolio Presentation
 
-The final portfolio presentation provides a comprehensive overview of my academic journey throughout ITAI 2376 – Deep Learning in Artificial Intelligence.
+The final 10-slide presentation summarizes my academic journey throughout ITAI 2376, highlighting key deep learning concepts, completed assignments, experimental results, technical skills, and individual projects.
 
-The presentation highlights:
+### Presentation Deliverables
 
-- Key deep learning concepts and course modules.
-- Completed assignments and academic achievements.
-- Midterm diffusion model experiment.
-- CyberShield AI final project.
-- Technical skills and practical experience.
-- Learning reflections and professional development.
+| Resource | Description | Access |
+|---|---|---|
+| Presentation Documentation | Overview and presentation highlights | [View Documentation](Portfolio-Presentation/README.md) |
+| PowerPoint | Editable 10-slide presentation | [View PowerPoint](Portfolio-Presentation/Pf_EvaAbouHarb_ITAI2376.pptx) |
+| PDF | Final presentation for academic submission | [View PDF](Portfolio-Presentation/Pf_EvaAbouHarb_ITAI2376.pdf) |
 
-**Presentation Status:** In development.
-
-The final PowerPoint presentation and PDF version will be added upon completion.
+**Presentation Status:** Completed.
 
 ## Academic Integrity and Attribution
 
